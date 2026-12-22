@@ -1,0 +1,9 @@
+# BOAFO redistributes no data: never commit downloaded datasets.
+data/
+*.arrow
+*.parquet
+*.wav
+*.mp3
+*.flac
+__pycache__/
+.venv/
